@@ -19,7 +19,7 @@
 * `POST /api/routes/search` – return relevant routes (filtered by data/ params)
 * `GET /api/chirps/:id` - returns route
 * `POST /api/chirps` - creates a route (with relevant pins)
-### **Activities**
+### **activities**
 * `GET /api/activities` – return current user’s activity
 * `GET /api/activities/:id` – return an activity
 * `DELETE /api/activities/:id` – delete an activity
