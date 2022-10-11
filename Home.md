@@ -1,1 +1,1 @@
-MapNRun, a MapMyRun clone, is a social media application that allows users to design their running route and share it publicly or with their friend the record of their activities that can be viewed and liked by other users.
+# MapNRun, a MapMyRun clone, is a social media application that allows users to design their running route and share it publicly or with their friend the record of their activities that can be viewed and liked by other users.
